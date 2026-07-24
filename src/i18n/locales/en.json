@@ -1,0 +1,205 @@
+{
+  "navbar": {
+    "home": "HOME",
+    "services": "OUR SERVICES",
+    "about": "ABOUT US",
+    "visionMission": "VISION & MISSION",
+    "contact": "CONTACT US",
+    "cta": "GET A QUOTE"
+  },
+  "visionMission": {
+    "badge": "Corporate",
+    "title": "OUR VISION & MISSION",
+    "subtitle": "Guiding principles driving operational excellence and global trust.",
+    "vision": {
+      "label": "Our Vision",
+      "headline": "Empowering Global Industries Through Sustainable Procurement",
+      "body": "To become a globally recognized and trusted procurement partner, delivering innovative, sustainable, and reliable supply solutions that empower industries and create long-term value for our clients worldwide."
+    },
+    "mission": {
+      "label": "Our Mission",
+      "headline": "Delivering Quality, Efficiency, and Integrity",
+      "body": "Our mission is to provide high-quality products, efficient procurement services, and tailored supply chain solutions to industrial sectors worldwide. We are committed to integrity, operational excellence, customer satisfaction, and building lasting partnerships through reliability, responsiveness, and continuous improvement."
+    },
+    "pillars": {
+      "label": "Our Core Values",
+      "integrity": {
+        "title": "Integrity & Trust",
+        "body": "Uncompromising ethical standards in global trade."
+      },
+      "excellence": {
+        "title": "Operational Excellence",
+        "body": "Optimized supply chain efficiency and responsiveness."
+      },
+      "partnerships": {
+        "title": "Lasting Partnerships",
+        "body": "Long-term commitment through continuous improvement."
+      }
+    },
+    "cta": {
+      "title": "LET'S BUILD A STRONGER FUTURE TOGETHER",
+      "subtitle": "Partner with PORT Trade & Consultancy for reliable, efficient, and sustainable industrial supply solutions.",
+      "button": "Get a Quote"
+    }
+  },
+  "hero": {
+    "badge": "YOUR TRUSTED GLOBAL SUPPLY PARTNER",
+    "title": "GLOBAL INDUSTRIAL",
+    "titleHighlight": "SUPPLY SOLUTIONS",
+    "subtitle": "PORT Trade & Consultancy provides comprehensive procurement, sourcing and supply chain solutions for oil & gas, petrochemical, energy, manufacturing, marine, mining, construction, infrastructure and other industrial sectors across the world.",
+    "ctaPrimary": "LEARN MORE",
+    "ctaSecondary": "CONTACT US"
+  },
+  "stats": {
+    "experience": "Years of Experience",
+    "partnerships": "Global Partnerships",
+    "supply": "24/7 Uninterrupted Supply",
+    "satisfaction": "Customer Satisfaction",
+    "badges": {
+      "reliableQuality": {
+        "title": "RELIABLE QUALITY",
+        "text": "High quality products from reliable global partners."
+      },
+      "globalSourcing": {
+        "title": "GLOBAL SOURCING",
+        "text": "Worldwide network and strategic partnerships."
+      },
+      "onTimeDelivery": {
+        "title": "ON-TIME DELIVERY",
+        "text": "Commitment to timely delivery and efficiency."
+      },
+      "customerFocus": {
+        "title": "CUSTOMER FOCUS",
+        "text": "Tailored solutions to meet your business needs."
+      },
+      "safetyFirst": {
+        "title": "SAFETY FIRST",
+        "text": "Commitment to HSE and international standards."
+      }
+    }
+  },
+  "services": {
+    "sectionBadge": "Our Capabilities",
+    "title": "Core Supply Capabilities",
+    "subtitle": "Comprehensive supply and procurement solutions across all operational categories for oil & gas, energy, and industrial sectors worldwide.",
+    "industrial": {
+      "title": "INDUSTRIAL & TECHNICAL SUPPLIES",
+      "text": "Equipment, spare parts, MRO materials, electrical, instrumentation and automation solutions."
+    },
+    "hse": {
+      "title": "HSE & SAFETY SOLUTIONS",
+      "text": "Complete range of PPE, safety equipment, firefighting systems and emergency solutions."
+    },
+    "workwear": {
+      "title": "INDUSTRIAL WORKWEAR & UNIFORMS",
+      "text": "High quality workwear, FR clothing, safety footwear, gloves and protective clothing solutions."
+    },
+    "office": {
+      "title": "OFFICE & ADMINISTRATIVE SUPPLIES",
+      "text": "Office furniture, IT equipment, stationery, administrative and corporate supplies."
+    },
+    "general": {
+      "title": "GENERAL SUPPLY & PROCUREMENT",
+      "text": "A to Z general supply, facility management, consumables and operational support materials."
+    }
+  },
+  "about": {
+    "sectionBadge": "About Us",
+    "title": "Your Trusted Partner in",
+    "titleHighlight": "Energy & Trade",
+    "description": "Established in 2019, PORT Foreign Trade & Energy Inc. is a diversified procurement and supply company operating in oil & gas, refining, petrochemical and energy industries. Based in Istanbul, we serve markets across Europe, the Middle East and Asia.",
+    "readMore": "READ MORE",
+    "whyChooseBadge": "Why Choose Us",
+    "whyChooseTitle": "Why Choose",
+    "whyChooseTitleHighlight": "PORT?",
+    "sectorsBadge": "Sectors",
+    "sectorsTitle": "Industries",
+    "sectorsTitleHighlight": "We Serve",
+    "whyChooseItems": [
+      "Extensive global supplier network",
+      "Competitive pricing & cost efficiency",
+      "Strict quality control & inspection",
+      "Professional & dedicated team",
+      "Efficient logistics & freight",
+      "Long-term partnership approach"
+    ],
+    "industries": {
+      "oilGas": "OIL & GAS",
+      "refineries": "REFINERIES",
+      "petrochemical": "PETROCHEMICAL",
+      "energyPower": "ENERGY & POWER",
+      "marine": "MARINE",
+      "industrial": "INDUSTRIAL"
+    },
+    "badge": "About Us",
+    "paragraph1": "Port TC is an organization specializing in general supply and international trade operations within the global oil, gas, and heavy industry sectors. Based in Turkey, we provide uninterrupted services to markets across Europe, the Middle East, and Asia.",
+    "paragraph2": "We develop innovative solutions to enhance our clients' operational efficiency, optimize costs, and minimize supply chain risks.",
+    "experience": "10+ Years of Industry Experience",
+    "mission": "Mission",
+    "missionText": "Sustainable supply",
+    "quality": "Quality",
+    "qualityText": "Highest standards",
+    "team": "Team",
+    "teamText": "Experienced experts"
+  },
+  "partners": {
+    "badge": "Our Partners",
+    "title": "Global References and Partners",
+    "subtitle": "Alongside our trusted partners worldwide, we serve the industry's largest players.",
+    "ctaTitle": "LET'S BUILD A STRONGER FUTURE TOGETHER",
+    "ctaDescription": "We are ready to support your business with our reliable supply solutions, dedicated procurement team and global network of trusted partners.",
+    "ctaButton": "CONTACT US"
+  },
+  "contact": {
+    "badge": "Contact",
+    "title": "Get a Quote / Contact Us",
+    "subtitle": "Get in touch with us for your projects and supply needs. Our expert team will respond as soon as possible.",
+    "getInTouch": "Get In Touch",
+    "contactInformation": "Contact Information",
+    "responseTime": "Our team responds to all inquiries within 24 business hours.",
+    "companyName": "Company Name",
+    "companyNamePlaceholder": "Your company name",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Your first and last name",
+    "email": "Email Address",
+    "emailPlaceholder": "example@company.com",
+    "message": "Message",
+    "messagePlaceholder": "Briefly describe your supply needs and projects...",
+    "submit": "Send Message",
+    "submitting": "Sending...",
+    "success": "Sent Successfully",
+    "successMessage": "Your message has been sent successfully! Our team will get back to you shortly.",
+    "error": "An error occurred. Please try again.",
+    "errorConnection": "Connection error. Please try again."
+  },
+  "footer": {
+    "brandDescription": "Your trusted partner for global supply, procurement and consulting services in oil, gas, energy and industrial sectors since 2019.",
+    "quickLinks": "Quick Links",
+    "ourServices": "Our Services",
+    "contactHeading": "Contact",
+    "navHome": "Home",
+    "navAbout": "About Us",
+    "navServices": "Our Services",
+    "navVisionMission": "Vision & Mission",
+    "navContact": "Contact Us",
+    "serviceIndustrial": "Industrial & Technical Supplies",
+    "serviceHSE": "HSE & Safety Solutions",
+    "serviceWorkwear": "Workwear & Uniforms",
+    "serviceOffice": "Office Supplies",
+    "serviceGeneral": "General Procurement",
+    "description": "Your trusted partner in global refinery supply and international trade operations.",
+    "corporate": "Corporate",
+    "services": "Services",
+    "contact": "Contact",
+    "address": "Duvarci Sokak No1 D3 34347 Ortakoy ISTANBUL / Turkey",
+    "phone": "+90 212 337 37 44",
+    "email": "info@porttc.com.tr",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "copyright": "© {{year}} PORT Foreign Trade & Energy Inc. All rights reserved.",
+    "refinerySupply": "Refinery Supply",
+    "globalTrading": "Global Trading",
+    "supplyChain": "Supply Chain",
+    "logistics": "Logistics"
+  }
+}

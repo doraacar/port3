@@ -1,0 +1,205 @@
+{
+  "navbar": {
+    "home": "ANA SAYFA",
+    "services": "HİZMETLERİMİZ",
+    "about": "HAKKIMIZDA",
+    "visionMission": "VİZYON & MİSYON",
+    "contact": "İLETİŞİM",
+    "cta": "TEKLİF AL"
+  },
+  "visionMission": {
+    "badge": "Kurumsal",
+    "title": "VİZYONUMUZ & MİSYONUMUZ",
+    "subtitle": "Operasyonel mükemmellik ve küresel güveni yönlendiren ilkeler.",
+    "vision": {
+      "label": "Vizyonumuz",
+      "headline": "Sürdürülebilir Tedarik ile Küresel Endüstrileri Güçlendirmek",
+      "body": "Sektörleri güçlendiren ve dünya çapındaki müşterilerimiz için uzun vadeli değer yaratan yenilikçi, sürdürülebilir ve güvenilir tedarik çözümleri sunarak küresel ölçekte tanınan ve güvenilen bir satın alma ortağı olmak."
+    },
+    "mission": {
+      "label": "Misyonumuz",
+      "headline": "Kalite, Verimlilik ve Dürüstlük Sunmak",
+      "body": "Dünya çapındaki endüstriyel sektörlere yüksek kaliteli ürünler, verimli satın alma hizmetleri ve özel tedarik zinciri çözümleri sunmaktır. Dürüstlük, operasyonel mükemmellik, müşteri memnuniyeti ve güvenilirlik, hızlı yanıt verme ile sürekli iyileştirme yoluyla kalıcı ortaklıklar kurmaya kararlıyız."
+    },
+    "pillars": {
+      "label": "Temel Değerlerimiz",
+      "integrity": {
+        "title": "Dürüstlük & Güven",
+        "body": "Küresel ticarette taviz verilmeyen etik standartlar."
+      },
+      "excellence": {
+        "title": "Operasyonel Mükemmellik",
+        "body": "Optimize edilmiş tedarik zinciri verimliliği ve hızlı yanıt."
+      },
+      "partnerships": {
+        "title": "Kalıcı Ortaklıklar",
+        "body": "Sürekli iyileştirme yoluyla uzun vadeli bağlılık."
+      }
+    },
+    "cta": {
+      "title": "GELECEĞİ BİRLİKTE DAHA GÜÇLÜ KURALIM",
+      "subtitle": "Güvenilir, verimli ve sürdürülebilir endüstriyel tedarik çözümleri için PORT Trade & Consultancy ile ortak olun.",
+      "button": "Teklif Al"
+    }
+  },
+  "hero": {
+    "badge": "GÜVENİLİR KÜRESEL TEDARİK ORTAĞINIZ",
+    "title": "KÜRESEL ENDÜSTRİYEL",
+    "titleHighlight": "TEDARİK ÇÖZÜMLERİ",
+    "subtitle": "PORT Trade & Consultancy; dünya genelinde petrol & gaz, petrokimya, enerji, imalat, denizcilik, madencilik, inşaat, altyapı ve diğer endüstriyel sektörler için kapsamlı satın alma, tedarik ve tedarik zinciri çözümleri sunar.",
+    "ctaPrimary": "DAHA FAZLA BİLGİ",
+    "ctaSecondary": "BİZİMLE İLETİŞİME GEÇİN"
+  },
+  "stats": {
+    "experience": "Yıllık Deneyim",
+    "partnerships": "Global Ortaklık",
+    "supply": "Kesintisiz Tedarik",
+    "satisfaction": "Müşteri Memnuniyeti",
+    "badges": {
+      "reliableQuality": {
+        "title": "GÜVENİLİR KALİTE",
+        "text": "Güvenilir küresel ortaklardan yüksek kaliteli ürünler."
+      },
+      "globalSourcing": {
+        "title": "KÜRESEL TEDARİK",
+        "text": "Dünya çapında ağ ve stratejik ortaklıklar."
+      },
+      "onTimeDelivery": {
+        "title": "ZAMANINDA TESLİMAT",
+        "text": "Zamanında teslimat ve verimliliğe bağlılık."
+      },
+      "customerFocus": {
+        "title": "MÜŞTERİ ODAKLI",
+        "text": "İş ihtiyaçlarınızı karşılamak için özel çözümler."
+      },
+      "safetyFirst": {
+        "title": "ÖNCE GÜVENLİK",
+        "text": "İSG ve uluslararası standartlara bağlılık."
+      }
+    }
+  },
+  "services": {
+    "sectionBadge": "Yeteneklerimiz",
+    "title": "Temel Tedarik Yetenekleri",
+    "subtitle": "Dünya genelinde petrol & gaz, enerji ve endüstriyel sektörler için tüm operasyonel kategorilerde kapsamlı tedarik ve satın alma çözümleri.",
+    "industrial": {
+      "title": "ENDÜSTRİYEL & TEKNİK MALZEMELER",
+      "text": "Ekipman, yedek parça, MRO malzemeleri, elektrik, enstrümantasyon ve otomasyon çözümleri."
+    },
+    "hse": {
+      "title": "İSG & GÜVENLİK ÇÖZÜMLERİ",
+      "text": "KKD, güvenlik ekipmanları, yangın söndürme sistemleri ve acil durum çözümlerinin tam yelpazesi."
+    },
+    "workwear": {
+      "title": "ENDÜSTRİYEL İŞ GİYSİSİ & ÜNİFORMALAR",
+      "text": "Yüksek kaliteli iş giysileri, aleve dayanıklı kıyafetler, emniyet ayakkabıları, eldiven ve koruyucu giysi çözümleri."
+    },
+    "office": {
+      "title": "OFİS & İDARİ MALZEMELER",
+      "text": "Ofis mobilyaları, BT ekipmanları, kırtasiye, idari ve kurumsal malzemeler."
+    },
+    "general": {
+      "title": "GENEL TEDARİK & SATINALMA",
+      "text": "A'dan Z'ye genel tedarik, tesis yönetimi, sarf malzemeleri ve operasyonel destek malzemeleri."
+    }
+  },
+  "about": {
+    "sectionBadge": "Hakkımızda",
+    "title": "Güvenilir Ortağınız",
+    "titleHighlight": "Enerji & Ticarette",
+    "description": "2019 yılında kurulan PORT Dış Ticaret & Enerji A.Ş., petrol & gaz, rafineri, petrokimya ve enerji sektörlerinde faaliyet gösteren çeşitlendirilmiş bir tedarik şirketidir. İstanbul merkezli olarak Avrupa, Orta Doğu ve Asya pazarlarına hizmet vermekteyiz.",
+    "readMore": "DAHA FAZLA",
+    "whyChooseBadge": "Neden Biz",
+    "whyChooseTitle": "Neden",
+    "whyChooseTitleHighlight": "PORT?",
+    "sectorsBadge": "Sektörler",
+    "sectorsTitle": "Hizmet Verdiğimiz",
+    "sectorsTitleHighlight": "Endüstriler",
+    "whyChooseItems": [
+      "Kapsamlı küresel tedarikçi ağı",
+      "Rekabetçi fiyatlandırma ve maliyet verimliliği",
+      "Sıkı kalite kontrol ve denetim",
+      "Profesyonel ve özel ekip",
+      "Verimli lojistik ve navlun",
+      "Uzun vadeli ortaklık yaklaşımı"
+    ],
+    "industries": {
+      "oilGas": "PETROL & GAZ",
+      "refineries": "RAFİNERİLER",
+      "petrochemical": "PETROKİMYA",
+      "energyPower": "ENERJİ & GÜÇ",
+      "marine": "DENİZCİLİK",
+      "industrial": "ENDÜSTRİYEL"
+    },
+    "badge": "Hakkımızda",
+    "paragraph1": "Port TC, küresel petrol, gaz ve ağır sanayi sektörlerinde genel tedarik ve uluslararası ticaret operasyonlarında uzmanlaşmış bir kuruluştur. Türkiye merkezli operasyonlarımızla, Avrupa, Ortadoğu ve Asya pazarlarına kesintisiz hizmet sunuyoruz.",
+    "paragraph2": "Müşterilerimizin operasyonel verimliliğini artırmak, maliyetleri optimize etmek ve tedarik zinciri risklerini minimize etmek için yenilikçi çözümler geliştiriyoruz.",
+    "experience": "10+ Yıllık Sektör Deneyimi",
+    "mission": "Misyon",
+    "missionText": "Sürdürülebilir tedarik",
+    "quality": "Kalite",
+    "qualityText": "En yüksek standartlar",
+    "team": "Ekip",
+    "teamText": "Deneyimli uzmanlar"
+  },
+  "partners": {
+    "badge": "İş Ortaklarımız",
+    "title": "Global Referanslar ve Partnerler",
+    "subtitle": "Dünya çapında güvenilir iş ortaklarımızla birlikte, sektörün en büyük oyuncularına hizmet veriyoruz.",
+    "ctaTitle": "GELECEĞİ BİRLİKTE DAHA GÜÇLÜ KURALIM",
+    "ctaDescription": "Güvenilir tedarik çözümlerimiz, özel satın alma ekibimiz ve güvenilir iş ortaklarının küresel ağımızla işletmenizi desteklemeye hazırız.",
+    "ctaButton": "BİZİMLE İLETİŞİME GEÇİN"
+  },
+  "contact": {
+    "badge": "İletişim",
+    "title": "Teklif İsteyin / İletişime Geçin",
+    "subtitle": "Projeleriniz ve tedarik ihtiyaçlarınız için bizimle iletişime geçin. Uzman ekibimiz en kısa sürede size dönüş sağlayacaktır.",
+    "getInTouch": "İletişime Geçin",
+    "contactInformation": "İletişim Bilgileri",
+    "responseTime": "Ekibimiz tüm sorulara 24 iş saati içinde yanıt verir.",
+    "companyName": "Şirket Adı",
+    "companyNamePlaceholder": "Şirket adınız",
+    "fullName": "Ad Soyad",
+    "fullNamePlaceholder": "Adınız ve soyadınız",
+    "email": "E-posta Adresi",
+    "emailPlaceholder": "ornek@firma.com",
+    "message": "Mesajınız",
+    "messagePlaceholder": "Tedarik ihtiyaçlarınızı ve projelerinizi kısaca açıklayın...",
+    "submit": "Mesaj Gönder",
+    "submitting": "Gönderiliyor...",
+    "success": "Başarıyla Gönderildi",
+    "successMessage": "Mesajınız başarıyla gönderildi! Ekibimiz en kısa sürede sizinle iletişime geçecektir.",
+    "error": "Bir hata oluştu. Lütfen tekrar deneyin.",
+    "errorConnection": "Bağlantı hatası. Lütfen tekrar deneyin."
+  },
+  "footer": {
+    "brandDescription": "2019'dan bu yana petrol, gaz, enerji ve endüstriyel sektörlerde küresel tedarik, satın alma ve danışmanlık hizmetleri için güvenilir ortağınız.",
+    "quickLinks": "Hızlı Bağlantılar",
+    "ourServices": "Hizmetlerimiz",
+    "contactHeading": "İletişim",
+    "navHome": "Ana Sayfa",
+    "navAbout": "Hakkımızda",
+    "navServices": "Hizmetlerimiz",
+    "navVisionMission": "Vizyon & Misyon",
+    "navContact": "İletişim",
+    "serviceIndustrial": "Endüstriyel & Teknik Malzemeler",
+    "serviceHSE": "İSG & Güvenlik Çözümleri",
+    "serviceWorkwear": "İş Giysisi & Üniforma",
+    "serviceOffice": "Ofis Malzemeleri",
+    "serviceGeneral": "Genel Tedarik",
+    "description": "Küresel rafineri tedarik ve uluslararası ticaret operasyonlarında güvenilir iş ortağınız.",
+    "corporate": "Kurumsal",
+    "services": "Hizmetler",
+    "contact": "İletişim",
+    "address": "Duvarci Sokak No1 D3 34347 Ortakoy ISTANBUL / Turkey",
+    "phone": "+90 212 337 37 44",
+    "email": "info@porttc.com.tr",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "copyright": "© {{year}} Port TC Ticaret A.Ş. Tüm hakları saklıdır.",
+    "refinerySupply": "Rafineri Tedariki",
+    "globalTrading": "Global Trading",
+    "supplyChain": "Tedarik Zinciri",
+    "logistics": "Lojistik"
+  }
+}
